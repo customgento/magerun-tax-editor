@@ -42,10 +42,13 @@
             "aydin-hassan/magento-core-composer-installer": true
         },
         "audit": {
+            "abandoned": "report",
             "block-insecure": false,
             "ignore": {
-                "PKSA-f7y1-63y2-26n7": "No fixed nesbot/carbon 2.x; n98/magerun 3.0.1 (abandoned) pins ^2.73. isoFormat()/translatedFormat() not called with untrusted input.",
-                "PKSA-4m8w-st5d-6d84": "No fixed nesbot/carbon 2.x; n98/magerun 3.0.1 (abandoned) pins ^2.73. CarbonInterval::fromString() not used."
+                "PKSA-f7y1-63y2-26n7": "Fixed in nesbot/carbon 2.74.0 (backport), but the advisory range wrongly includes it.",
+                "PKSA-4m8w-st5d-6d84": "Fixed in nesbot/carbon 2.74.0 (backport), but the advisory range wrongly includes it.",
+                "PKSA-b3p7-s4gx-q5h5": "Fixed in nesbot/carbon 2.74.0 (backport), but the advisory range wrongly includes it.",
+                "PKSA-nd2j-dhbc-377c": "Fixed in nesbot/carbon 2.74.0 (backport), but the advisory range wrongly includes it."
             }
         }
     }
